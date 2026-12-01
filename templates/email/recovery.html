@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Сброс пароля · Аккред на 100</title>
+  <style>
+    /* Подключаем Gilroy для клиентов, поддерживающих веб-шрифты */
+    @import url('https://fonts.googleapis.com/css2?family=Gilroy:wght@400;600;700&display=swap');
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f4f5; font-family: 'Gilroy', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased;">
+  <table width="100%" border="0" cellpadding="0" cellspacing="0" align="center" bgcolor="#f4f4f5" style="background-color:#f4f4f5;">
+    <tr>
+      <td align="center" style="padding:40px 0;">
+        <!-- Основной контейнер письма -->
+        <table width="500" border="0" cellpadding="0" cellspacing="0" align="center" style="max-width:500px; width:100%; background:#ffffff; border-radius:20px; box-shadow:0 8px 24px rgba(0,0,0,0.05);">
+          <!-- Логотип / Заголовок -->
+          <tr>
+            <td align="center" style="padding:32px 32px 20px;">
+              <h1 style="margin:0; font-weight:700; font-size:24px; line-height:1.3; color:#14181b; letter-spacing:-0.02em;">
+                Аккред на 100
+              </h1>
+              <p style="margin:8px 0 0; font-weight:400; font-size:15px; color:#5e6a71; line-height:1.4;">
+                Восстановление доступа
+              </p>
+            </td>
+          </tr>
+
+          <!-- Иконка или декоративная линия -->
+          <tr>
+            <td align="center" style="padding:0 32px;">
+              <table width="100%" border="0" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td style="border-bottom:1px solid #e9ebec;"></td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Основной текст -->
+          <tr>
+            <td align="left" style="padding:28px 32px 16px; color:#14181b; font-size:16px; line-height:1.5;">
+              <p style="margin:0 0 16px; font-weight:500;">Здравствуйте!</p>
+              <p style="margin:0 0 24px; font-weight:400;">
+                Вы запросили сброс пароля для входа в приложение «Аккред на 100».
+                Нажмите на кнопку ниже, чтобы установить новый пароль.
+              </p>
+
+              <!-- Кнопка с основным действием -->
+              <table width="100%" border="0" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td align="center" style="padding:0 0 28px;">
+                    <a href="{{ .ConfirmationURL }}" target="_blank" style="display:inline-block; background:#6cb47e; color:#ffffff; text-decoration:none; font-weight:600; font-size:17px; padding:14px 32px; border-radius:60px; box-shadow:0 4px 8px rgba(108,180,126,0.25); line-height:1.2; border:1px solid #6cb47e;">Сбросить пароль</a>
+                  </td>
+                </tr>
+              </table>
+
+          <!-- Предупреждение безопасность -->
+          <tr>
+            <td align="left" style="padding:0 32px 8px;">
+              <p style="margin:0; font-size:14px; color:#5e6a71; line-height:1.5;">
+                ⏱️ Срок действия кода и ссылки — 60 минут.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td align="left" style="padding:0 32px 32px;">
+              <p style="margin:0; font-size:14px; color:#5e6a71; line-height:1.5;">
+                🔒 Если вы не запрашивали сброс пароля, просто проигнорируйте это письмо.
+                Ваша учётная запись остаётся в безопасности.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Футер -->
+          <tr>
+            <td align="center" style="padding:16px 32px 24px; border-top:1px solid #e9ebec;">
+              <p style="margin:0; font-size:13px; color:#8e9ba3;">
+                © Аккред на 100 · С уважением, команда поддержки
+              </p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

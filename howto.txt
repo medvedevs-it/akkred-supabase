@@ -1,0 +1,5 @@
+Снять бэкап 
+docker-compose exec -T db -U postgres -d postgres --clean --create > supabase_dump_19_01_26.sql
+
+Восстановить
+docker-compose exec -T db psql -U postgres -d postgres < supabase_dump.sql
